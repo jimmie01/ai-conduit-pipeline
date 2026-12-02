@@ -135,5 +135,6 @@
   "llm.asm",
   "Reloc",
   "f-ck_data_brokers",
-  "foxhound"
+  "foxhound",
+  "Captae"
 ]
