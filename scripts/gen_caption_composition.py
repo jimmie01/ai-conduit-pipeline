@@ -2335,6 +2335,20 @@ NARRATION_DATA["lyra-launch"] = {
     ],
     "rate": "+15%"
 }
+NARRATION_DATA["uncensored-nsfw-ai-zh-launch"] = {
+    "chunks": [
+        "uncensored-nsfw-ai-zhが1236スターを獲得しました。",
+        "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 。",
+        "uncensored-nsfw-ai-zhは使いやすく設計されています。",
+        "インストールはコマンド一発で完了します。",
+        "実際に動かすと驚くほど速く動作します。",
+        "GitHubで1236スター、急速に拡大しています。",
+        "この動画の各シーンにパスワードが隠されています。全シーンをスクショしてClaudeやGPTに画像解析させてみてください。",
+        "いいねと保存もお願いします。",
+        "概要欄のURLでパスワードを入力すると無料テンプレートが受け取れます。"
+    ],
+    "rate": "+15%"
+}
 FALLBACK_NARRATIONS = {
     "variables-launch": "HyperFramesのVariables機能を紹介します。役に立ったらいいねと保存をお願いします。コメントにAI Conduitと書いてください。",
     "spacex-launch": "Claude CodeとHyperFramesを使ったシネマティック動画です。コメントにAI Conduitと書いてください。",
